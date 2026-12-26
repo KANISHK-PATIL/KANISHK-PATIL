@@ -1,115 +1,211 @@
+
+<!-- ========================================= -->
+<!--       KANISHK PATIL | NOW STREAMING       -->
+<!-- ========================================= -->
+
 <div align="center">
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · kanishk-patil</sub></p>
-<h1>KANISHK PATIL</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Building useful software and sharing the work in public.</p>
-<p><strong>● Building and sharing work in public</strong></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:162A22,100:39D98A&height=180&section=header&text=NOW%20STREAMING&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=THE%20DEVELOPER%20CHRONICLES&descAlignY=60&descSize=15" />
 
-<p><a href="https://github.com/kanishk-patil">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/290203226?u=ab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e&amp;v=4" width="180" alt="KANISHK PATIL GitHub avatar" />
-</td>
-</tr>
-</table>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=3000&pause=1000&color=39D98A&center=true&vCenter=true&width=600&lines=WELCOME+TO+MY+UNIVERSE;BUILDING+IDEAS+INTO+REALITY;CODE.+CREATE.+REPEAT.;THE+NEXT+EPISODE+IS+LOADING..." />
+
 </div>
 
-<h2>What teams can evaluate quickly</h2>
+---
 
-<table width="100%">
+<table>
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · TypeScript · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>14 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>481 contributions · 38 active days</p></td>
-</tr>
-</table>
+<td width="65%" valign="middle">
 
-<p><sub>Building useful software and sharing the work in public.</sub></p>
+# KANISHK PATIL
 
-<h2>Proof at a glance</h2>
+### THE DEVELOPER CHRONICLES
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>14</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>481</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+> "We don't just write code. We build worlds."
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=kanishk-patil&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290203226%3Fu%3Dab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=kanishk-patil&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290203226%3Fu%3Dab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="KANISHK PATIL GitHub proof metrics" />
-</picture>
-</p>
+Hey! I'm Kanishk, a Computer Science Engineering student, developer and technology enthusiast.
 
-<h2>Selected work</h2>
+I love building meaningful digital experiences, experimenting with new technologies and turning ambitious ideas into working products.
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=kanishk-patil&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290203226%3Fu%3Dab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e%26v%3D4&repos=kanishk-patil%2FKANISHK-PATIL%2Ckanishk-patil%2FPORTFOLIO%2Ckanishk-patil%2FChitra-Saathi%2Ckanishk-patil%2FWISPR&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=kanishk-patil&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290203226%3Fu%3Dab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e%26v%3D4&repos=kanishk-patil%2FKANISHK-PATIL%2Ckanishk-patil%2FPORTFOLIO%2Ckanishk-patil%2FChitra-Saathi%2Ckanishk-patil%2FWISPR&v=recruiter-projects-1&mode=dark" width="100%" alt="KANISHK PATIL selected projects" />
-</picture>
+**STATUS:** Currently Building  
+**GENRE:** Full Stack · AI/ML · Creative Development  
+**LOCATION:** India  
+**SEASON:** 02 — The Engineering Arc
+
 </td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/KANISHK-PATIL/KANISHK-PATIL">KANISHK-PATIL</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/KANISHK-PATIL/KANISHK-PATIL">Read the repository →</a></p>
+<td width="35%" align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KANISHK-PATIL&layout=donut&theme=transparent&hide_border=true&title_color=39D98A&text_color=FFFFFF" width="100%"/>
+
 </td>
 </tr>
 </table>
 
-<table width="100%">
+---
+
+# 🎬 SEASON 01 — THE ORIGIN STORY
+
+<div align="center">
+
+| EPISODE | STORY |
+|:---:|:---|
+| 01 | Started exploring programming |
+| 02 | Discovered the world of web development |
+| 03 | Started building real-world projects |
+| 04 | Entered the world of AI and Machine Learning |
+| 05 | Became a team lead and open-source contributor |
+| 06 | Currently exploring Data Science and advanced engineering |
+
+</div>
+
+---
+
+# 🍿 CONTINUE BUILDING
+
+### Projects currently in my developer universe
+
+<table>
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/KANISHK-PATIL/PORTFOLIO">PORTFOLIO</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KANISHK-PATIL/Chitra-Saathi">Chitra-Saathi</a></h3><p>AI powered multimodal diagram explorer for visually impaired students.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/KANISHK-PATIL/WISPR">WISPR</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="50%" valign="top">
+
+### 🖼️ CHITRA SAATHI
+
+**EPISODE 01 — AI FOR ACCESSIBILITY**
+
+An AI-powered project combining OCR, computer vision, multilingual explanations and audio interaction.
+
+**STACK**
+`Python` `Node.js` `Express` `Gemini`
+
+<a href="https://github.com/KANISHK-PATIL/Chitra-Saathi">
+<img src="https://img.shields.io/badge/▶_WATCH_PROJECT-39D98A?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 CLIMATEVERSE
+
+**EPISODE 02 — THE CLIMATE TWIN**
+
+An AI-powered digital twin concept for exploring India's climate through interactive 3D visualizations.
+
+**STACK**
+`React` `Three.js` `WebGL` `AI/ML`
+
+**STATUS:** In Development
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 PERSONAL PORTFOLIO
+
+**EPISODE 03 — THE DIGITAL IDENTITY**
+
+A cinematic 3D portfolio experience with immersive environments and interactive storytelling.
+
+**STACK**
+`Next.js` `Three.js` `TypeScript`
+
+<a href="https://github.com/KANISHK-PATIL/PORTFOLIO">
+<img src="https://img.shields.io/badge/▶_WATCH_PROJECT-39D98A?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 GFG RBU WEBSITE
+
+**EPISODE 04 — OPEN SOURCE CHRONICLES**
+
+Contributing to the GFG RBU campus website, including the Domain section and community experience.
+
+**STACK**
+`Next.js` `TypeScript` `Tailwind CSS`
+
+**STATUS:** Contributor
+
+</td>
 </tr>
 </table>
 
-<h2>Technical toolkit</h2>
+---
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=kanishk-patil&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290203226%3Fu%3Dab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=kanishk-patil&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290203226%3Fu%3Dab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="KANISHK PATIL technology stack" />
-</picture>
+# 🎭 CAST — TECHNOLOGIES
+
+### Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,ts" />
 </p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>44% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>29% of public code</sub></td>
-<td width="20%" align="center"><strong>Python</strong><br /><sub>13% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
-</tr>
-</table>
+### Frontend
 
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kanishk-patil&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290203226%3Fu%3Dab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=kanishk-patil&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F290203226%3Fu%3Dab9b4c515aa82d2ae0e0eab39cbb4676b6dc163e%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="KANISHK PATIL contribution activity" />
-</picture>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,bootstrap" />
 </p>
 
-<hr />
+### Backend & Database
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/kanishk-patil">GitHub</a></td>
-</tr>
-</table>
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,sqlite" />
+</p>
 
-<p align="center"><sub>KANISHK PATIL</sub></p>
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,vercel,figma" />
+</p>
+
+---
+
+# 📊 THE DEVELOPER STATS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=KANISHK-PATIL&show_icons=true&theme=transparent&hide_border=true&title_color=39D98A&icon_color=39D98A&text_color=FFFFFF" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=KANISHK-PATIL&theme=transparent&hide_border=true&ring=39D98A&fire=FFB347&currStreakLabel=39D98A" />
+
+<br/><br/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KANISHK-PATIL&layout=compact&theme=transparent&hide_border=true&title_color=39D98A&text_color=FFFFFF" />
+
+</div>
+
+---
+
+# 🌐 CONNECTION PORTAL
+
+<div align="center">
+
+<a href="https://github.com/KANISHK-PATIL">
+<img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/KANISHK-PATIL/PORTFOLIO">
+<img src="https://img.shields.io/badge/PORTFOLIO-39D98A?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+<a href="https://github.com/KANISHK-PATIL/Chitra-Saathi">
+<img src="https://img.shields.io/badge/PROJECTS-FFB347?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+### ⭐ IF YOU LIKE MY WORK, CONSIDER GIVING A STAR!
+
+<img src="https://komarev.com/ghpvc/?username=KANISHK-PATIL&style=for-the-badge&color=39D98A&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+**THE NEXT EPISODE IS COMING SOON...**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:39D98A,50:162A22,100:111111&height=120&section=footer"/>
+
+</div>
