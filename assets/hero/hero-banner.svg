@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="Now streaming: Kanishk Patil"><defs><clipPath id="c"><rect width="1200" height="480" rx="24"/></clipPath><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1a13"/><stop offset="1" stop-color="#5a2432"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffb45c"/><stop offset="1" stop-color="#ff5d73" stop-opacity="0"/></radialGradient>
+<linearGradient id="fade"><stop offset=".4" stop-color="#07100c"/><stop offset=".75" stop-color="#07100c" stop-opacity="0"/></linearGradient></defs>
+<g clip-path="url(#c)"><rect x="0" y="0" width="1200" height="480" rx="0" fill="url(#bg)" /><circle cx="930" cy="200" r="190" fill="url(#glow)"/>
+<path d="M730 480Q750 370 865 345L935 380L1005 345Q1120 370 1145 480Z" fill="#090b0c"/>
+<path d="M900 300h70v60l-35 30l-35-30Z" fill="#d99a7c"/>
+<path d="M850 170Q850 90 935 90T1020 175Q1018 285 935 335Q852 285 850 170Z" fill="#efb896"/>
+<path d="M825 285Q850 250 840 180Q825 75 915 62Q960 30 1000 75Q1060 90 1040 180Q1035 260 1060 290L1005 270L1015 180Q985 170 975 130Q955 180 900 190L925 145Q890 185 850 195L870 275Z" fill="#111015"/>
+<g fill="none" stroke="#24191a" stroke-width="5"><circle cx="893" cy="220" r="33"/><circle cx="977" cy="220" r="33"/><path d="M926 215q9-8 18 0M878 221q15-9 30 0M962 221q15-9 30 0M915 290q20 9 40 0"/></g><rect x="0" y="0" width="1200" height="480" rx="0" fill="url(#fade)" />
+<text x="56" y="80" font-size="20" fill="#ff7a2f" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="700" letter-spacing="4">▶ NOW STREAMING</text>
+<text x="52" y="205" font-size="118" fill="#f4ead5" font-family="'Bebas Neue','Oswald','Arial Narrow','Roboto Condensed',Impact,sans-serif" font-weight="700" textLength="620" lengthAdjust="spacingAndGlyphs">KANISHK PATIL</text>
+<rect x="56" y="232" width="90" height="4" rx="0" fill="#ff7a2f" />
+<text x="56" y="280" font-size="22" fill="#f4ead5" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" >SEASON 01  |  Computer Science Student</text>
+<text x="56" y="314" font-size="22" fill="#f4ead5" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" >Full Stack Developer  |  AI/ML Explorer</text>
+<text x="56" y="390" font-size="22" fill="#9aa89f" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-style="italic">“Building things that make technology feel like magic.”</text></g></svg>
