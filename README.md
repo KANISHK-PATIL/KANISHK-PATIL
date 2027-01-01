@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero/hero-banner.svg" alt="Kanishk Patil: CS student, full stack developer, AI/ML explorer" width="100%"></p>
+<p align="center"><img src="assets/hero/hero-banner.svg" alt="Kanishk Patil: CS student, full stack developer AI/ML explorer" width="100%"></p>
 <p align="center">
 <a href="https://github.com/KANISHK-PATIL"><img src="assets/ui/view.svg" alt="View profile" width="180"></a>
 <a href="https://github.com/KANISHK-PATIL/PORTFOLIO"><img src="assets/ui/about.svg" alt="More about me" width="196"></a>
